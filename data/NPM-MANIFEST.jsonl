@@ -326,6 +326,7 @@
 {"package":"@dougen/dsh-deepseek-usage"}
 {"package":"@dph/taskboard"}
 {"package":"@dpskk2/dsh-chatsync"}
+{"package":"@dptech-corp/bohrium-dsh-bohr-cli"}
 {"package":"@dr-co/dsh-graceful-restart"}
 {"package":"@dr-co/dsh-nodes"}
 {"package":"@dreanzy/dsh-mcp-pack"}
@@ -658,6 +659,7 @@
 {"package":"@infcel/dsh-prompt-optimizer"}
 {"package":"@internetnutzer/dsh-asc"}
 {"package":"@inventec/dsh-copilot-auth"}
+{"package":"@ipollo/dsh-suite"}
 {"package":"@irerc/dsh-deepseek-web"}
 {"package":"@iridensity_gray/dsh-quick-restart"}
 {"package":"@iridensity_gray/dsh-session-notify"}
@@ -706,6 +708,7 @@
 {"package":"@jhcai11/oh-my-dsh"}
 {"package":"@jia-tools/dsh-remote-web-ui"}
 {"package":"@jia-tools/dsh-session-context-config"}
+{"package":"@jiale-cheng-ning/dsh-mcp-hub"}
 {"package":"@jianfengwang/dsh-commandcode"}
 {"package":"@jiangzhenguo/dsh-codegraph"}
 {"package":"@jiangzhenguo/dsh-lottie-player"}
@@ -799,6 +802,9 @@
 {"package":"@knopki/dsh-prompt-profiles"}
 {"package":"@knyazevai/dsh-provider"}
 {"package":"@kobenfang/dsh-biga"}
+{"package":"@kobenfang/dsh-eyes"}
+{"package":"@kobenfang/dsh-fruitpi"}
+{"package":"@kobenfang/dsh-listform"}
 {"package":"@kober-basket/dsh-cachescope"}
 {"package":"@kolmopdf/dsh-kolmopdf"}
 {"package":"@konnga/dsh-hud"}
@@ -937,6 +943,7 @@
 {"package":"@lklkuu/dsh-prompt-optimizer"}
 {"package":"@lkzc19/dsh-workspace-virtual-groups"}
 {"package":"@lmmzss/dsh-plugin-balance"}
+{"package":"@local/dsh-progress-tree"}
 {"package":"@loftspire/dsh-shot"}
 {"package":"@log.li/dsh-automode"}
 {"package":"@logic-dante/dsh-conversation-manager"}
@@ -2020,6 +2027,7 @@
 {"package":"dsh-advisor-chain"}
 {"package":"dsh-advisor-group"}
 {"package":"dsh-advisor-plugin"}
+{"package":"dsh-aemeath-theme"}
 {"package":"dsh-affect"}
 {"package":"dsh-aftermath"}
 {"package":"dsh-afterwave-style"}
@@ -4969,6 +4977,7 @@
 {"package":"dsh-open-with-vscode"}
 {"package":"dsh-openai-bridge"}
 {"package":"dsh-openai-oauth"}
+{"package":"dsh-openbitfun"}
 {"package":"dsh-openclaw-memory"}
 {"package":"dsh-opencli"}
 {"package":"dsh-opencode-bridge"}
@@ -8039,6 +8048,7 @@
 {"package":"pstack-dsh"}
 {"package":"qcc-dsh-mcp-legal-oauth"}
 {"package":"qcc-dsh-mcp-oauth"}
+{"package":"qdd"}
 {"package":"qfish"}
 {"package":"qing-self"}
 {"package":"qiushi-dsh-evidence-audit"}
