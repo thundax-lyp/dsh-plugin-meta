@@ -306,6 +306,7 @@
 {"package":"@dickpy/dsh-imagegen"}
 {"package":"@dightendless/dsh-bridge-browser"}
 {"package":"@dingtalk-real-ai/dsh-dingtalk"}
+{"package":"@dingyi222666/dsh-focus-chat"}
 {"package":"@dingyi222666/dsh-session-notification"}
 {"package":"@dingyi222666/dsh-wakatime"}
 {"package":"@dmh2002/dsh-connect-qoder"}
@@ -446,6 +447,7 @@
 {"package":"@ethanyoq/dsh-invoice-downloader"}
 {"package":"@everclear077/dsh-progressive-tools"}
 {"package":"@evomap/dsh-evolver"}
+{"package":"@evoresearch/dsh-plugin"}
 {"package":"@exagone313/dsh-podman"}
 {"package":"@fabianactor/dsh-lil-whale-group"}
 {"package":"@fabianactor/dsh-lil-whale-group-ui"}
@@ -2213,6 +2215,7 @@
 {"package":"dsh-approval-translator"}
 {"package":"dsh-approval-voice"}
 {"package":"dsh-approval-why"}
+{"package":"dsh-approve-for-me"}
 {"package":"dsh-appshot"}
 {"package":"dsh-appshots"}
 {"package":"dsh-aqua-input-check"}
@@ -2258,6 +2261,7 @@
 {"package":"dsh-artcraft-plugin-wordcraft"}
 {"package":"dsh-artcraft-preview-panel"}
 {"package":"dsh-artel"}
+{"package":"dsh-artifact"}
 {"package":"dsh-artifact-center"}
 {"package":"dsh-artifact-index"}
 {"package":"dsh-artifact-linker"}
@@ -3613,6 +3617,7 @@
 {"package":"dsh-fishpai"}
 {"package":"dsh-flakefinder"}
 {"package":"dsh-flash"}
+{"package":"dsh-flash-presets"}
 {"package":"dsh-flash-skin"}
 {"package":"dsh-fleet-monitor"}
 {"package":"dsh-fleetseek"}
@@ -5179,6 +5184,7 @@
 {"package":"dsh-piano-nav"}
 {"package":"dsh-picflow"}
 {"package":"dsh-pick"}
+{"package":"dsh-piggy"}
 {"package":"dsh-piliaurora-wall"}
 {"package":"dsh-pilot"}
 {"package":"dsh-pim-lint"}
@@ -7947,6 +7953,7 @@
 {"package":"local-shell-mcp-dsh"}
 {"package":"love-companion"}
 {"package":"lume-dsh-plugin"}
+{"package":"lumerical-fdtd-skills"}
 {"package":"lumina-dsh"}
 {"package":"lunheng-article-pipeline"}
 {"package":"maa-dsh-skill"}
@@ -7992,6 +7999,7 @@
 {"package":"obsidian-dsh-acp"}
 {"package":"odai-dsh-plugin"}
 {"package":"ofttold-memory"}
+{"package":"oh-my-dsh"}
 {"package":"oh-my-dsh-slim"}
 {"package":"oh-my-knowledge"}
 {"package":"oil-dsh-title"}
