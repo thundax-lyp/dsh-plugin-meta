@@ -117,6 +117,7 @@ test("import deduplicates renamed repositories by ID, preserves npm associations
     (await read(directory, "pending.jsonl"))[0].error.code,
     "NOT_FOUND_OR_INACCESSIBLE",
   );
+  calls = 0;
   await importGithub({
     directory,
     source,
@@ -124,10 +125,42 @@ test("import deduplicates renamed repositories by ID, preserves npm associations
     now: time,
     log: () => {},
     fetchImplementation: async () =>
-      Response.json({ data: { r0: value(20, "o/c", 2) } }),
+      Response.json(
+        ++calls === 1
+          ? { data: { r0: value(10, "o/new"), r1: value(10, "o/new") } }
+          : { data: { r0: value(20, "o/c", 2) } },
+      ),
   });
   assert.equal((await read(directory, "manifest.jsonl")).length, 2);
   assert.deepEqual(await read(directory, "pending.jsonl"), []);
+});
+
+test("import transfers an exact reused alias and preserves the old identity and npm association", async () => {
+  const { directory } = await fixture();
+  const original = { ...row(10, "o/a"), npm_packages: ["old"] };
+  await writeFile(
+    join(directory, "manifest.jsonl"),
+    JSON.stringify(original) + "\n",
+  );
+  const source = catalog([{ url: "https://github.com/o/a", npm: "new" }]);
+  const run = (data) =>
+    importGithub({
+      directory,
+      source,
+      token: "test",
+      now: time,
+      log: () => {},
+      fetchImplementation: async () => Response.json({ data: { r0: data } }),
+    });
+  await run(null);
+  await run(value(20, "o/redirected"));
+  assert.deepEqual(await read(directory, "manifest.jsonl"), [original]);
+  await run(value(20, "O/A"));
+  const [previous, current] = await read(directory, "manifest.jsonl");
+  assert.deepEqual(previous, { ...original, source_repositories: [] });
+  assert.equal(current.repository_id, 20);
+  assert.deepEqual(current.source_repositories, ["o/a"]);
+  assert.deepEqual(current.npm_packages, ["new"]);
 });
 
 test("refresh preserves last good stars on partial failure, follows node IDs across rename and keeps npm separate", async () => {

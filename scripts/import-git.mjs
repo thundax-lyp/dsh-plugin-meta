@@ -71,27 +71,18 @@ export async function importGithub({
       row.source_repositories.map((name) => [name, row.repository_id]),
     ),
   );
-  const queue = [];
+  const queue = [...candidates];
+  const queuedNames = new Set(queue.map((item) => item.repository));
   for (const item of candidates) {
-    const id = aliases.get(item.repository);
-    if (id) {
-      const record = records.get(id);
-      record.npm_packages = sorted([
-        ...record.npm_packages,
-        ...item.npm_packages,
-      ]);
-      pending.delete(item.repository);
-    } else {
-      queue.push(item);
+    if (!aliases.has(item.repository))
       pending.set(item.repository, {
         ...item,
         error: failure("NOT_YET_RESOLVED", now.toISOString()),
       });
-    }
   }
   // Preserve unresolved historical locators and retry them even if absent upstream.
   for (const row of pending.values())
-    if (!queue.some((item) => item.repository === row.repository))
+    if (!queuedNames.has(row.repository))
       queue.push({
         repository: row.repository,
         npm_packages: row.npm_packages,
@@ -127,15 +118,25 @@ export async function importGithub({
         fetchImplementation,
       });
     } catch (error) {
-      for (const item of batch)
+      for (const item of batch) {
+        if (aliases.has(item.repository)) continue;
         pending.set(item.repository, {
           ...item,
           error: failure(error.code ?? "REQUEST_FAILED", now.toISOString()),
         });
+      }
       await save();
       throw error;
     }
     for (const { item, value, error } of results) {
+      const previousId = aliases.get(item.repository);
+      const changedIdentity =
+        previousId !== undefined && previousId !== value?.databaseId;
+      if (
+        changedIdentity &&
+        (error || value.nameWithOwner.toLowerCase() !== item.repository)
+      )
+        continue;
       if (error) {
         pending.set(item.repository, {
           ...item,
@@ -144,6 +145,15 @@ export async function importGithub({
         continue;
       }
       const old = records.get(value.databaseId);
+      if (old && old.node_id !== value.id)
+        throw Error(`GitHub node ID mismatch for ${value.databaseId}`);
+      if (changedIdentity) {
+        const previous = records.get(previousId);
+        previous.source_repositories = previous.source_repositories.filter(
+          (name) => name !== item.repository,
+        );
+      }
+      aliases.set(item.repository, value.databaseId);
       records.set(value.databaseId, {
         repository_id: value.databaseId,
         node_id: value.id,
