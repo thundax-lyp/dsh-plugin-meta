@@ -2013,6 +2013,7 @@
 {"package":"deepseek-harness-auth"}
 {"package":"deepseek-harness-background"}
 {"package":"deepseek-harness-for-vscode"}
+{"package":"deepseek-harness-game-studios"}
 {"package":"deepseek-harness-intelligent-ui"}
 {"package":"deepseek-harness-novel-studio"}
 {"package":"deepseek-harness-sentinel"}
@@ -2407,6 +2408,7 @@
 {"package":"dsh-auto-approval-frame"}
 {"package":"dsh-auto-approve"}
 {"package":"dsh-auto-check"}
+{"package":"dsh-auto-checkpoint"}
 {"package":"dsh-auto-classifier"}
 {"package":"dsh-auto-click"}
 {"package":"dsh-auto-collapse"}
@@ -2896,6 +2898,7 @@
 {"package":"dsh-code-taste"}
 {"package":"dsh-code-workbench"}
 {"package":"dsh-codearts"}
+{"package":"dsh-codearts-auth"}
 {"package":"dsh-codearts-dock"}
 {"package":"dsh-codebuddy-cli"}
 {"package":"dsh-codecraft"}
@@ -3266,6 +3269,7 @@
 {"package":"dsh-debate-simulator"}
 {"package":"dsh-decide"}
 {"package":"dsh-decision-engine"}
+{"package":"dsh-decision-review"}
 {"package":"dsh-decision-split"}
 {"package":"dsh-decisions-board"}
 {"package":"dsh-deckseek"}
@@ -3910,6 +3914,7 @@
 {"package":"dsh-gonic"}
 {"package":"dsh-goodies"}
 {"package":"dsh-google-drive"}
+{"package":"dsh-google-one"}
 {"package":"dsh-gopeed-downloader"}
 {"package":"dsh-gostc"}
 {"package":"dsh-gotify-notify"}
@@ -4188,6 +4193,7 @@
 {"package":"dsh-insurance-advisor"}
 {"package":"dsh-integration-settings"}
 {"package":"dsh-intel-pulse"}
+{"package":"dsh-intelligent-ui"}
 {"package":"dsh-intent-recognition"}
 {"package":"dsh-interconnect"}
 {"package":"dsh-interim-narration"}
@@ -5197,6 +5203,7 @@
 {"package":"dsh-output-setting"}
 {"package":"dsh-output-styles"}
 {"package":"dsh-outsourcing-expert"}
+{"package":"dsh-overall-mcp"}
 {"package":"dsh-overleaf"}
 {"package":"dsh-owlrunkit"}
 {"package":"dsh-pace-calc"}
@@ -7228,6 +7235,7 @@
 {"package":"dsh-think-zh"}
 {"package":"dsh-thinking-bar"}
 {"package":"dsh-thinking-effort-autoswitcher"}
+{"package":"dsh-thinking-guard"}
 {"package":"dsh-thinking-lang"}
 {"package":"dsh-thinking-levels"}
 {"package":"dsh-thinking-slider"}
