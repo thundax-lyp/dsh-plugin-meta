@@ -15357,4 +15357,4 @@
 {"repository_id":1482339619,"node_id":"R_kgDOWFq1Iw","repository":"zhang-1239/dsh-focus-loop","npm_packages":["@zhangxij/dsh-focus-loop"],"source_repositories":["zhang-1239/dsh-focus-loop"]}
 {"repository_id":1482563375,"node_id":"R_kgDOWF4fLw","repository":"miluli-web/dsh-openkodo","npm_packages":[],"source_repositories":["miluli-web/dsh-openkodo"]}
 {"repository_id":1485355953,"node_id":"R_kgDOWIi7sQ","repository":"sysusicily/dsh-context-track","npm_packages":[],"source_repositories":["sysusicily/dsh-context-track"]}
-{"repository_id":1485422536,"node_id":"R_kgDOWIm_yA","repository":"du-yuxuan/OneKey-Models","npm_packages":[],"source_repositories":["du-yuxuan/onekey-models"]}
+{"repository_id":1485422536,"node_id":"R_kgDOWIm_yA","repository":"du-yuxuan/OneKey-Models","npm_packages":["onekey-models"],"source_repositories":["du-yuxuan/onekey-models"]}
