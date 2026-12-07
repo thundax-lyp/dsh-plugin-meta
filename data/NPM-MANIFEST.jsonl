@@ -638,6 +638,7 @@
 {"package":"@hua-ri/dsh-ops"}
 {"package":"@huanghai-lab/dsh-custom-instructions"}
 {"package":"@huanhuan123/dsh-prompt-optimizer"}
+{"package":"@huanlin/dsh-plugin-aigc-canvas"}
 {"package":"@huanlin/dsh-plugin-better-sidebar-plugin-office"}
 {"package":"@huanlin/dsh-plugin-mineru"}
 {"package":"@huanlin/dsh-plugin-session-delete"}
@@ -2877,6 +2878,7 @@
 {"package":"dsh-cnb"}
 {"package":"dsh-cnb2api"}
 {"package":"dsh-cntokenworld-kb"}
+{"package":"dsh-cockpit"}
 {"package":"dsh-cocos-workbench"}
 {"package":"dsh-code"}
 {"package":"dsh-code-audit"}
@@ -3627,6 +3629,7 @@
 {"package":"dsh-f1-skin"}
 {"package":"dsh-fa-bidi"}
 {"package":"dsh-fact-check"}
+{"package":"dsh-factory-provider"}
 {"package":"dsh-fail-fast"}
 {"package":"dsh-fail-guard"}
 {"package":"dsh-fail-logger"}
@@ -4439,6 +4442,7 @@
 {"package":"dsh-live-terminal"}
 {"package":"dsh-live-token-stats"}
 {"package":"dsh-live2d-avatar"}
+{"package":"dsh-live2d-mao"}
 {"package":"dsh-live2d-pets"}
 {"package":"dsh-live2dwaifu"}
 {"package":"dsh-livechat"}
@@ -5657,6 +5661,7 @@
 {"package":"dsh-plugin-reverse-proxy"}
 {"package":"dsh-plugin-rightbar-divider"}
 {"package":"dsh-plugin-rioterm"}
+{"package":"dsh-plugin-risk-rule-design"}
 {"package":"dsh-plugin-rollout-scout"}
 {"package":"dsh-plugin-runcat-inventory"}
 {"package":"dsh-plugin-safe-route"}
@@ -6037,6 +6042,7 @@
 {"package":"dsh-qq-sounds"}
 {"package":"dsh-qq-stack"}
 {"package":"dsh-qq-tools"}
+{"package":"dsh-qq-whale"}
 {"package":"dsh-qqbot-bridge"}
 {"package":"dsh-qqbot-expands"}
 {"package":"dsh-qqbot-muu"}
@@ -6419,6 +6425,7 @@
 {"package":"dsh-sd-bridge-guard"}
 {"package":"dsh-sdd-progress-xc"}
 {"package":"dsh-search-audit"}
+{"package":"dsh-search-boost"}
 {"package":"dsh-search-enhance"}
 {"package":"dsh-search-failover"}
 {"package":"dsh-search-hub"}
@@ -7558,6 +7565,7 @@
 {"package":"dsh-user-question-nav"}
 {"package":"dsh-utf8-output"}
 {"package":"dsh-utodo"}
+{"package":"dsh-ux-plus"}
 {"package":"dsh-valley-meter"}
 {"package":"dsh-vantage"}
 {"package":"dsh-vault"}
@@ -7667,6 +7675,7 @@
 {"package":"dsh-vscode-themes2"}
 {"package":"dsh-vscode-workbench"}
 {"package":"dsh-vyra-screen-recorder"}
+{"package":"dsh-w-archive-manager"}
 {"package":"dsh-waaagh-ork"}
 {"package":"dsh-wabug"}
 {"package":"dsh-wage-pet"}
