@@ -1564,6 +1564,7 @@
 {"package":"@tomowang/dsh-data-agent"}
 {"package":"@tomowang/dsh-tui"}
 {"package":"@tonydua/dsh-web-search-exa"}
+{"package":"@tonyzdev/dsh-session-messaging"}
 {"package":"@tr1v3r/dsh-ltm"}
 {"package":"@tr1v3r/dsh-proxy"}
 {"package":"@trench-xinxin/dsh-tool-lens"}
@@ -3997,6 +3998,7 @@
 {"package":"dsh-goal-contract"}
 {"package":"dsh-goal-iteration"}
 {"package":"dsh-goal-loop"}
+{"package":"dsh-godbot"}
 {"package":"dsh-godot-skill"}
 {"package":"dsh-gokifu-compact"}
 {"package":"dsh-golden-partner"}
@@ -4742,6 +4744,7 @@
 {"package":"dsh-mem0"}
 {"package":"dsh-meme"}
 {"package":"dsh-memento"}
+{"package":"dsh-memewiki"}
 {"package":"dsh-memj"}
 {"package":"dsh-memledger"}
 {"package":"dsh-memoir"}
@@ -8380,6 +8383,7 @@
 {"package":"kimi-plugin-cc"}
 {"package":"kimi-webbridge-dsh"}
 {"package":"kkj-luna-dsh-image-bridge"}
+{"package":"knowledge-galaxy"}
 {"package":"kunpet-dsh"}
 {"package":"lara-dsh"}
 {"package":"last30days-skill-cn"}
