@@ -3553,6 +3553,7 @@
 {"package":"dsh-douyin-browser-local"}
 {"package":"dsh-douyin-ip-report"}
 {"package":"dsh-douyin-publish"}
+{"package":"dsh-douyin-scroll"}
 {"package":"dsh-douyin-webview"}
 {"package":"dsh-doxygen"}
 {"package":"dsh-doyourweb"}
@@ -3823,6 +3824,7 @@
 {"package":"dsh-first-mate"}
 {"package":"dsh-first-principles"}
 {"package":"dsh-first-prompt-bar"}
+{"package":"dsh-fish-buddy"}
 {"package":"dsh-fish-dream"}
 {"package":"dsh-fish-home"}
 {"package":"dsh-fish-jiyu"}
@@ -4582,6 +4584,7 @@
 {"package":"dsh-live-speak"}
 {"package":"dsh-live-terminal"}
 {"package":"dsh-live-token-stats"}
+{"package":"dsh-live-vibecoding"}
 {"package":"dsh-live2d-avatar"}
 {"package":"dsh-live2d-mao"}
 {"package":"dsh-live2d-pets"}
@@ -6627,6 +6630,7 @@
 {"package":"dsh-security-advisory-check"}
 {"package":"dsh-security-guard"}
 {"package":"dsh-security-judge"}
+{"package":"dsh-sedimem"}
 {"package":"dsh-see-now"}
 {"package":"dsh-seed-of-memory"}
 {"package":"dsh-seesion-copy-enhance"}
@@ -7826,6 +7830,7 @@
 {"package":"dsh-video-storyboard"}
 {"package":"dsh-video-to-notes"}
 {"package":"dsh-video-understand"}
+{"package":"dsh-video-workbench"}
 {"package":"dsh-video2agent"}
 {"package":"dsh-video2text"}
 {"package":"dsh-vidlens"}
@@ -7889,6 +7894,7 @@
 {"package":"dsh-vps"}
 {"package":"dsh-vps-manager"}
 {"package":"dsh-vps-ops"}
+{"package":"dsh-vram-switcher"}
 {"package":"dsh-vsc-git-graph"}
 {"package":"dsh-vsceditor"}
 {"package":"dsh-vscode-bridge-he"}
@@ -8383,6 +8389,7 @@
 {"package":"dshmarket-update-helper"}
 {"package":"dshmarketplace-plugin"}
 {"package":"dwguard-dsh-hmos"}
+{"package":"easyeda-agent-dsh"}
 {"package":"echobird"}
 {"package":"econtone-studio"}
 {"package":"edge-browser-bridge"}
@@ -8630,6 +8637,7 @@
 {"package":"vox-director"}
 {"package":"voyager"}
 {"package":"wallpaper-engine-dsh"}
+{"package":"wb-exec-dsh"}
 {"package":"web-forager"}
 {"package":"weread-dsh"}
 {"package":"weread-export"}
