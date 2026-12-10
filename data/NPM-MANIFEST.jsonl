@@ -1282,6 +1282,7 @@
 {"package":"@octagon-teams/dsh-octagon-alerts"}
 {"package":"@oh-agent/dsh-mcp-manager"}
 {"package":"@oh-my-dsh/stent-pack"}
+{"package":"@oh-story/dsh"}
 {"package":"@ohmykreee/dsh-remote-control"}
 {"package":"@oihai/dsh-harness-trace"}
 {"package":"@oil-oil/dsh-vision"}
@@ -3552,6 +3553,7 @@
 {"package":"dsh-douyin-agent-plus"}
 {"package":"dsh-douyin-browser-local"}
 {"package":"dsh-douyin-ip-report"}
+{"package":"dsh-douyin-life"}
 {"package":"dsh-douyin-publish"}
 {"package":"dsh-douyin-scroll"}
 {"package":"dsh-douyin-webview"}
@@ -4468,6 +4470,7 @@
 {"package":"dsh-lan-link"}
 {"package":"dsh-lan-pass"}
 {"package":"dsh-langfuse-plus"}
+{"package":"dsh-language-bridge"}
 {"package":"dsh-language-guard"}
 {"package":"dsh-lantern"}
 {"package":"dsh-lanxi-qq"}
@@ -4632,6 +4635,7 @@
 {"package":"dsh-locale-ko"}
 {"package":"dsh-locale-multilingual"}
 {"package":"dsh-locator"}
+{"package":"dsh-locus-bridge"}
 {"package":"dsh-log-gate"}
 {"package":"dsh-logicprobe"}
 {"package":"dsh-login-qr"}
