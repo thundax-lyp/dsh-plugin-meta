@@ -5209,6 +5209,7 @@
 {"package":"dsh-notes-board"}
 {"package":"dsh-notes-context"}
 {"package":"dsh-notes-plugin"}
+{"package":"dsh-notewall"}
 {"package":"dsh-notice-card"}
 {"package":"dsh-notice-center"}
 {"package":"dsh-notice-hooks"}
@@ -7172,6 +7173,7 @@
 {"package":"dsh-stall-guard"}
 {"package":"dsh-stand-reminder"}
 {"package":"dsh-standing-rules"}
+{"package":"dsh-stardew-blind-whale-farmer"}
 {"package":"dsh-stardewvalley-panel"}
 {"package":"dsh-starharbor"}
 {"package":"dsh-start"}
@@ -8505,6 +8507,7 @@
 {"package":"helloagents"}
 {"package":"hermes-dsh-bridge"}
 {"package":"hgdb-monitor"}
+{"package":"horon-harness"}
 {"package":"hover-glossary"}
 {"package":"huaweicloud-devkit"}
 {"package":"i-am-yuike"}
