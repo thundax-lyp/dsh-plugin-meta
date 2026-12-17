@@ -193,6 +193,7 @@
 {"package":"@caob23/dsh-browser-control"}
 {"package":"@caoxiaoa/dsh-office-desk"}
 {"package":"@caozeal/dsh-next-git"}
+{"package":"@captain1275/dsh-web-ui-all"}
 {"package":"@captainyufei/dsh-dock"}
 {"package":"@carbonzhao/dsh-offpeak-send"}
 {"package":"@carl2003/dsh-model-fallback"}
@@ -4913,6 +4914,7 @@
 {"package":"dsh-mac-companion"}
 {"package":"dsh-mac-completion-sound"}
 {"package":"dsh-mac-computer-use"}
+{"package":"dsh-mac-intel-update"}
 {"package":"dsh-mac-keep-awake"}
 {"package":"dsh-mac-notify"}
 {"package":"dsh-macos-computer-use"}
@@ -7396,6 +7398,7 @@
 {"package":"dsh-skin-win2000"}
 {"package":"dsh-sky-canvas"}
 {"package":"dsh-sky-window"}
+{"package":"dsh-skydivekit"}
 {"package":"dsh-skynet-prompt"}
 {"package":"dsh-slack"}
 {"package":"dsh-slash-new"}
@@ -8424,6 +8427,7 @@
 {"package":"dsh-wechat"}
 {"package":"dsh-wechat-access"}
 {"package":"dsh-wechat-assistant"}
+{"package":"dsh-wechat-bridge"}
 {"package":"dsh-wechat-deal-logger"}
 {"package":"dsh-wechat-deploy-plugin"}
 {"package":"dsh-wechat-mp"}
@@ -8966,6 +8970,7 @@
 {"package":"oh-my-dsh-slim"}
 {"package":"oh-my-knowledge"}
 {"package":"oil-dsh-title"}
+{"package":"omnimux"}
 {"package":"omnimux-clip"}
 {"package":"omnimux-market"}
 {"package":"omnimux-workflow"}
