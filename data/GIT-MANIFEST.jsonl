@@ -8237,7 +8237,7 @@
 {"repository_id":1429637360,"node_id":"R_kgDOVTaI8A","repository":"gu040303-ai/dsh-prompt-enhancer","npm_packages":[],"source_repositories":["gu040303-ai/dsh-prompt-enhancer"]}
 {"repository_id":1429647093,"node_id":"R_kgDOVTau9Q","repository":"gongfpp/dsh-novel-fish","npm_packages":["@gongfpp/dsh-novel-fish"],"source_repositories":["gongfpp/dsh-novel-fish"]}
 {"repository_id":1429663914,"node_id":"R_kgDOVTbwqg","repository":"apolenkov/dsh-provider-proxy","npm_packages":["@apolenkov/dsh-provider-proxy"],"source_repositories":["apolenkov/dsh-provider-proxy"]}
-{"repository_id":1429667106,"node_id":"R_kgDOVTb9Ig","repository":"JingYu-er/dsh-stm32","npm_packages":["dsh-stm32"],"source_repositories":["jingyu-er/dsh-stm32"]}
+{"repository_id":1429667106,"node_id":"R_kgDOVTb9Ig","repository":"JingYu-er/dsh-firmware","npm_packages":["dsh-stm32"],"source_repositories":["jingyu-er/dsh-stm32"]}
 {"repository_id":1429671266,"node_id":"R_kgDOVTcNYg","repository":"Xxsttb/dsh-sillytavern-presets","npm_packages":[],"source_repositories":["xxsttb/dsh-sillytavern-presets"]}
 {"repository_id":1429682710,"node_id":"R_kgDOVTc6Fg","repository":"gulagala001/dsh-extensions","npm_packages":[],"source_repositories":["gulagala001/dsh-extensions"]}
 {"repository_id":1429682818,"node_id":"R_kgDOVTc6gg","repository":"gulagala001/dsh-persona-plugin","npm_packages":[],"source_repositories":["gulagala001/dsh-persona-plugin"]}
@@ -10070,7 +10070,7 @@
 {"repository_id":1442002608,"node_id":"R_kgDOVfM2sA","repository":"tucaogege/dsh-workflow-panel","npm_packages":[],"source_repositories":["tucaogege/dsh-workflow-panel"]}
 {"repository_id":1442033301,"node_id":"R_kgDOVfOulQ","repository":"hhuapen/dsh-per-session-folder","npm_packages":[],"source_repositories":["hhuapen/dsh-per-session-folder"]}
 {"repository_id":1442034712,"node_id":"R_kgDOVfO0GA","repository":"99galaxy/dsh-turn-notify","npm_packages":["@99galaxy/dsh-turn-notify"],"source_repositories":["99galaxy/dsh-turn-notify"]}
-{"repository_id":1442043511,"node_id":"R_kgDOVfPWdw","repository":"zhirai-tech/dsh-token-manager","npm_packages":["dsh-token-manager"],"source_repositories":["zhirai-tech/dsh-token-manager"]}
+{"repository_id":1442043511,"node_id":"R_kgDOVfPWdw","repository":"ZHIRAI-Labs/dsh-token-manager","npm_packages":["dsh-token-manager"],"source_repositories":["zhirai-tech/dsh-token-manager"]}
 {"repository_id":1442046698,"node_id":"R_kgDOVfPi6g","repository":"1jincheng/dsh-first-paint","npm_packages":[],"source_repositories":["1jincheng/dsh-first-paint"]}
 {"repository_id":1442053332,"node_id":"R_kgDOVfP81A","repository":"zou240/dsh-plugins","npm_packages":["dsh-plugin-steward"],"source_repositories":["zou240/dsh-plugins"]}
 {"repository_id":1442080679,"node_id":"R_kgDOVfRnpw","repository":"lucagiftzek/dsh-fs-reobserve","npm_packages":["@lucagiftzek/dsh-fs-reobserve"],"source_repositories":["lucagiftzek/dsh-fs-reobserve"]}
