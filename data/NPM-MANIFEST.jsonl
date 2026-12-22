@@ -893,6 +893,7 @@
 {"package":"@just-ai/dsh-auto-update"}
 {"package":"@jwbo6/dsh-rea"}
 {"package":"@k99k5/dsh-suggest-card"}
+{"package":"@kadaliao/dsh-bots"}
 {"package":"@kadaliao/dsh-images"}
 {"package":"@kadima-code/dsh-session-mirror"}
 {"package":"@kagurazakayashi/dsh-delete-session"}
@@ -2289,6 +2290,7 @@
 {"package":"bgjobs"}
 {"package":"billion-context"}
 {"package":"billion-context-dsh"}
+{"package":"bloomtutor-dsh"}
 {"package":"box-select-copy"}
 {"package":"brooks-lint"}
 {"package":"campfire-dsh-plugin"}
@@ -3713,6 +3715,7 @@
 {"package":"dsh-cua-driver"}
 {"package":"dsh-cua-driver-indicator"}
 {"package":"dsh-cua-linux"}
+{"package":"dsh-cua-turbo"}
 {"package":"dsh-cubox"}
 {"package":"dsh-cue-bank"}
 {"package":"dsh-cuigengji-plugin"}
@@ -5159,12 +5162,15 @@
 {"package":"dsh-livechat"}
 {"package":"dsh-living"}
 {"package":"dsh-living-memory"}
+{"package":"dsh-llm-antigravity-acp"}
 {"package":"dsh-llm-api-pool"}
 {"package":"dsh-llm-as-a-verifier"}
 {"package":"dsh-llm-balance"}
 {"package":"dsh-llm-codex"}
 {"package":"dsh-llm-codex-app-server"}
 {"package":"dsh-llm-detector"}
+{"package":"dsh-llm-devin-acp"}
+{"package":"dsh-llm-dumate"}
 {"package":"dsh-llm-effort-zh"}
 {"package":"dsh-llm-failover"}
 {"package":"dsh-llm-fallbacks"}
