@@ -996,6 +996,7 @@
 {"package":"@lcthe/dsh-usage-monitor"}
 {"package":"@lczment/dsh-window"}
 {"package":"@leaf233/dsh-model-gateway"}
+{"package":"@leavewhite9088/dsh-plugin-harness-bus"}
 {"package":"@leetoners/dsh-ui-subagent-monitor"}
 {"package":"@leisureyu/dsh-chat"}
 {"package":"@leisureyu/dsh-smart-dl"}
@@ -1128,6 +1129,7 @@
 {"package":"@lmmzss/dsh-plugin-balance"}
 {"package":"@lmxzsa/dsh-session-search"}
 {"package":"@local/dsh-progress-tree"}
+{"package":"@local/smart-ppt-studio"}
 {"package":"@loftspire/dsh-shot"}
 {"package":"@log.li/dsh-automode"}
 {"package":"@logic-dante/dsh-conversation-manager"}
@@ -4452,6 +4454,7 @@
 {"package":"dsh-game-daily"}
 {"package":"dsh-game-market"}
 {"package":"dsh-game-material-master"}
+{"package":"dsh-game-studio-presets"}
 {"package":"dsh-gap-feed"}
 {"package":"dsh-gateway"}
 {"package":"dsh-gear-mode"}
@@ -5171,6 +5174,7 @@
 {"package":"dsh-littlestar-meeting"}
 {"package":"dsh-liuyao"}
 {"package":"dsh-live-captions"}
+{"package":"dsh-live-compact"}
 {"package":"dsh-live-compact-pro"}
 {"package":"dsh-live-compact-x"}
 {"package":"dsh-live-data"}
@@ -6018,6 +6022,7 @@
 {"package":"dsh-opendesign-go"}
 {"package":"dsh-opendesign-limit"}
 {"package":"dsh-opendesign-runway"}
+{"package":"dsh-opendirector"}
 {"package":"dsh-openfin"}
 {"package":"dsh-openrouter-live"}
 {"package":"dsh-openrouter-plus"}
@@ -7909,6 +7914,7 @@
 {"package":"dsh-skin-win2000"}
 {"package":"dsh-sky-canvas"}
 {"package":"dsh-sky-window"}
+{"package":"dsh-skydive-win"}
 {"package":"dsh-skydivekit"}
 {"package":"dsh-skynet-prompt"}
 {"package":"dsh-slack"}
@@ -9422,6 +9428,7 @@
 {"package":"edge-browser-bridge"}
 {"package":"eggsoup-dsh-themes"}
 {"package":"emotion-state-portrait"}
+{"package":"enikk"}
 {"package":"envoy-dsh"}
 {"package":"euthyna"}
 {"package":"eva-inspired-theme"}

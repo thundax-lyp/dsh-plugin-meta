@@ -209,7 +209,7 @@
 {"repository_id":1256966134,"node_id":"R_kgDOSuvH9g","repository":"symmetryseeker/math-agent-framework","npm_packages":[],"source_repositories":["symmetryseeker/math-agent-framework"]}
 {"repository_id":1257262289,"node_id":"R_kgDOSvBM0Q","repository":"Lumos-789/VoiceTranser","npm_packages":[],"source_repositories":["lumos-789/voicetranser"]}
 {"repository_id":1257835113,"node_id":"R_kgDOSvkKaQ","repository":"Zhizhi-2986/leek-fund","npm_packages":["dsh-leek-fund"],"source_repositories":["zhizhi-2986/leek-fund"]}
-{"repository_id":1258189993,"node_id":"R_kgDOSv50qQ","repository":"gtt116/enikk","npm_packages":[],"source_repositories":["gtt116/enikk"]}
+{"repository_id":1258189993,"node_id":"R_kgDOSv50qQ","repository":"gtt116/enikk","npm_packages":["enikk"],"source_repositories":["gtt116/enikk"]}
 {"repository_id":1258344515,"node_id":"R_kgDOSwDQQw","repository":"newpage1/ascend-npu-profiling-tuning-skill","npm_packages":[],"source_repositories":["newpage1/ascend-npu-profiling-tuning-skill"]}
 {"repository_id":1259108597,"node_id":"R_kgDOSwx49Q","repository":"zhuzhaoyun/Molio","npm_packages":["dsh-plugin-molio"],"source_repositories":["zhuzhaoyun/molio"]}
 {"repository_id":1259110872,"node_id":"R_kgDOSwyB2A","repository":"dabaicai001/starhub","npm_packages":[],"source_repositories":["dabaicai001/starhub"]}
@@ -340,7 +340,7 @@
 {"repository_id":1314807642,"node_id":"R_kgDOTl5fWg","repository":"starsstreaming/beautiCode","npm_packages":["beauticode-dsh"],"source_repositories":["starsstreaming/beauticode"]}
 {"repository_id":1315919904,"node_id":"R_kgDOTm9YIA","repository":"sandbaseai/sandbase-skills","npm_packages":["@sandbaseai/dsh-skills"],"source_repositories":["sandbaseai/sandbase-skills"]}
 {"repository_id":1316202030,"node_id":"R_kgDOTnOmLg","repository":"mudden2380078550-creator/write-chinese-long-screenplay","npm_packages":[],"source_repositories":["mudden2380078550-creator/write-chinese-long-screenplay"]}
-{"repository_id":1318028532,"node_id":"R_kgDOTo-E9A","repository":"shiker1996/jianzi-editroom","npm_packages":["jianzi-content-workbench"],"source_repositories":["shiker1996/wechat-editroom"]}
+{"repository_id":1318028532,"node_id":"R_kgDOTo-E9A","repository":"shiker1996/jianzi-editroom","npm_packages":["jianzi-content-workbench"],"source_repositories":["shiker1996/jianzi-editroom","shiker1996/wechat-editroom"]}
 {"repository_id":1318161506,"node_id":"R_kgDOTpGMYg","repository":"ximizhou/convenient_window_free","npm_packages":["dsh-convenient-window"],"source_repositories":["ximizhou/convenient_window_free"]}
 {"repository_id":1318330553,"node_id":"R_kgDOTpQguQ","repository":"Lyn-77/ProMentor","npm_packages":[],"source_repositories":["0xlyn77/promentor","lyn-77/promentor"]}
 {"repository_id":1318562243,"node_id":"R_kgDOTpepww","repository":"h4dex/opc-nexus","npm_packages":["aibox-control-center"],"source_repositories":["h4dex/opc-nexus"]}
@@ -1123,7 +1123,7 @@
 {"repository_id":1334110740,"node_id":"R_kgDOT4TqFA","repository":"YaoleWu/dsh-task-relay","npm_packages":[],"source_repositories":["lesliewylie/dsh-task-relay","yaolewu/dsh-task-relay"]}
 {"repository_id":1334111729,"node_id":"R_kgDOT4Tt8Q","repository":"lsjspl/dsh-plugin-grok2api-media-tool","npm_packages":["dsh-plugin-grok2api-media-tool"],"source_repositories":["lsjspl/dsh-plugin-grok2api-media-tool"]}
 {"repository_id":1334111967,"node_id":"R_kgDOT4Tu3w","repository":"golitter/dsh-deepseek-billing","npm_packages":[],"source_repositories":["golitter/dsh-deepseek-billing"]}
-{"repository_id":1334114196,"node_id":"R_kgDOT4T3lA","repository":"yistar04/dsh-chatgpt-bridge","npm_packages":["dsh-chatgpt-bridge"],"source_repositories":["jiezeng2004-design/dsh-chatgpt-bridge"]}
+{"repository_id":1334114196,"node_id":"R_kgDOT4T3lA","repository":"yistar04/dsh-chatgpt-bridge","npm_packages":["dsh-chatgpt-bridge"],"source_repositories":["jiezeng2004-design/dsh-chatgpt-bridge","yistar04/dsh-chatgpt-bridge"]}
 {"repository_id":1334115490,"node_id":"R_kgDOT4T8og","repository":"Karbo123/DSH-EvoResearch","npm_packages":["@evoresearch/dsh-plugin"],"source_repositories":["karbo123/dsh-evoresearch"]}
 {"repository_id":1334116121,"node_id":"R_kgDOT4T_GQ","repository":"SeverusZh/dsh-yolo-mode","npm_packages":["dsh-yolo-mode"],"source_repositories":["severuszh/dsh-yolo-mode"]}
 {"repository_id":1334118559,"node_id":"R_kgDOT4UInw","repository":"Mars-Sea/dsh-commandcode-provider","npm_packages":["@mars-sea/dsh-commandcode-provider"],"source_repositories":["mars-sea/dsh-commandcode-provider"]}
@@ -1230,7 +1230,7 @@
 {"repository_id":1334286813,"node_id":"R_kgDOT4eZ3Q","repository":"magicOF2/dsh-chat-width-customizer","npm_packages":[],"source_repositories":["magicof2/dsh-chat-width-customizer"]}
 {"repository_id":1334287625,"node_id":"R_kgDOT4edCQ","repository":"nanshan1995/DSH-Plugin-Market","npm_packages":[],"source_repositories":["nanshan1995/dsh-plugin-market"]}
 {"repository_id":1334296085,"node_id":"R_kgDOT4e-FQ","repository":"Nyasers/DSHana","npm_packages":[],"source_repositories":["nyasers/dshana"]}
-{"repository_id":1334298839,"node_id":"R_kgDOT4fI1w","repository":"yistar04/dsh-requirements-alignment","npm_packages":["dsh-requirements-alignment"],"source_repositories":["jiezeng2004-design/dsh-requirements-alignment"]}
+{"repository_id":1334298839,"node_id":"R_kgDOT4fI1w","repository":"yistar04/dsh-requirements-alignment","npm_packages":["dsh-requirements-alignment"],"source_repositories":["jiezeng2004-design/dsh-requirements-alignment","yistar04/dsh-requirements-alignment"]}
 {"repository_id":1334302358,"node_id":"R_kgDOT4fWlg","repository":"fredalxin/dsh-solo-thinking","npm_packages":["dsh-plugin-solo-thinking"],"source_repositories":["fredalxin/dsh-solo-thinking"]}
 {"repository_id":1334303719,"node_id":"R_kgDOT4fb5w","repository":"cheshireez/dsh-skill-hub","npm_packages":["dsh-skill-hub"],"source_repositories":["cheshireez/dsh-skill-hub"]}
 {"repository_id":1334303936,"node_id":"R_kgDOT4fcwA","repository":"Smalldy/godot-bridge","npm_packages":["godot-bridge"],"source_repositories":["smalldy/godot-bridge"]}
@@ -7122,7 +7122,7 @@
 {"repository_id":1418224050,"node_id":"R_kgDOVIhhsg","repository":"hackmagic/dsh-unreal-agentlink","npm_packages":[],"source_repositories":["hackmagic/dsh-unreal-agentlink"]}
 {"repository_id":1418225356,"node_id":"R_kgDOVIhmzA","repository":"sunrulin123/dsh-community-web-ui","npm_packages":[],"source_repositories":["sunrulin123/dsh-community-web-ui"]}
 {"repository_id":1418243496,"node_id":"R_kgDOVIitqA","repository":"StartOver000/SuperPower-dsh","npm_packages":[],"source_repositories":["startover000/superpower-dsh"]}
-{"repository_id":1418281101,"node_id":"R_kgDOVIlAjQ","repository":"leaveWhite9088/harness-bus","npm_packages":[],"source_repositories":["leavewhite9088/harness-bus"]}
+{"repository_id":1418281101,"node_id":"R_kgDOVIlAjQ","repository":"leaveWhite9088/harness-bus","npm_packages":["@leavewhite9088/dsh-plugin-harness-bus"],"source_repositories":["leavewhite9088/harness-bus"]}
 {"repository_id":1418310908,"node_id":"R_kgDOVIm0_A","repository":"yfwu2020/dsh-opencode-go-second","npm_packages":["dsh-opencode-go-second"],"source_repositories":["yfwu2020/dsh-opencode-go-second"]}
 {"repository_id":1418328981,"node_id":"R_kgDOVIn7lQ","repository":"Fleey/dsh-workspace-capabilities","npm_packages":[],"source_repositories":["fleey/dsh-workspace-capabilities"]}
 {"repository_id":1418353166,"node_id":"R_kgDOVIpaDg","repository":"Knight-Zjy/dsh-workspace-categories","npm_packages":["dsh-workspace-categories"],"source_repositories":["knight-zjy/dsh-workspace-categories"]}
@@ -8960,7 +8960,7 @@
 {"repository_id":1434356452,"node_id":"R_kgDOVX6K5A","repository":"ownduck/dsh-skill-experts","npm_packages":["@woosau/dsh-skill-experts"],"source_repositories":["ownduck/dsh-skill-experts"]}
 {"repository_id":1434357980,"node_id":"R_kgDOVX6Q3A","repository":"clarag0d/dsh-locale-multilingual","npm_packages":["dsh-locale-multilingual"],"source_repositories":["clarag0d/dsh-locale-multilingual"]}
 {"repository_id":1434360692,"node_id":"R_kgDOVX6bdA","repository":"gghyoo/dsh-download-image","npm_packages":[],"source_repositories":["gghyoo/dsh-download-image"]}
-{"repository_id":1434365270,"node_id":"R_kgDOVX6tVg","repository":"ThinkFlowLab/OpenDirector","npm_packages":[],"source_repositories":["thinkflowlab/opendirector"]}
+{"repository_id":1434365270,"node_id":"R_kgDOVX6tVg","repository":"ThinkFlowLab/OpenDirector","npm_packages":["dsh-opendirector"],"source_repositories":["thinkflowlab/opendirector"]}
 {"repository_id":1434380426,"node_id":"R_kgDOVX7oig","repository":"Flamencoff/dsh-xiaozhushou","npm_packages":["dsh-xiaozhushou"],"source_repositories":["flamencoff/dsh-xiaozhushou"]}
 {"repository_id":1434384141,"node_id":"R_kgDOVX73DQ","repository":"RDYRD/dsh-session-files","npm_packages":[],"source_repositories":["rdyrd/dsh-session-files"]}
 {"repository_id":1434394407,"node_id":"R_kgDOVX8fJw","repository":"jett1011586853/dsh-qinghua-console","npm_packages":[],"source_repositories":["jett1011586853/dsh-qinghua-console"]}
@@ -10422,7 +10422,7 @@
 {"repository_id":1444123937,"node_id":"R_kgDOVhOVIQ","repository":"lishuaibing521/dsh-hermes-feishu","npm_packages":[],"source_repositories":["lishuaibing521/dsh-hermes-feishu"]}
 {"repository_id":1444133053,"node_id":"R_kgDOVhO4vQ","repository":"wdj20050927/dsh-quality-guard","npm_packages":["dsh-quality-guard"],"source_repositories":["wdj20050927/dsh-quality-guard"]}
 {"repository_id":1444136625,"node_id":"R_kgDOVhPGsQ","repository":"kianajunjie/dsh-hippocampus","npm_packages":[],"source_repositories":["kianajunjie/dsh-hippocampus"]}
-{"repository_id":1444141525,"node_id":"R_kgDOVhPZ1Q","repository":"Tranquillitatis-Lab/dsh-live-compact","npm_packages":[],"source_repositories":["tranquillitatis-lab/dsh-live-compact"]}
+{"repository_id":1444141525,"node_id":"R_kgDOVhPZ1Q","repository":"Tranquillitatis-Lab/dsh-live-compact","npm_packages":["dsh-live-compact"],"source_repositories":["tranquillitatis-lab/dsh-live-compact"]}
 {"repository_id":1444144741,"node_id":"R_kgDOVhPmZQ","repository":"drypeek/dsh-git-multirepo","npm_packages":["dsh-git-multirepo"],"source_repositories":["drypeek/dsh-git-multirepo"]}
 {"repository_id":1444148880,"node_id":"R_kgDOVhP2kA","repository":"abworks-dev/dsh-hooks","npm_packages":[],"source_repositories":["abworks-dev/dsh-hooks"]}
 {"repository_id":1444158849,"node_id":"R_kgDOVhQdgQ","repository":"hanshengcc/callai-seo-mcp","npm_packages":["@callaiapi/seo"],"source_repositories":["hanshengcc/callai-seo-mcp"]}
@@ -10762,7 +10762,7 @@
 {"repository_id":1445911295,"node_id":"R_kgDOVi7a_w","repository":"Jfreey/dsh-opencode-go-usage","npm_packages":[],"source_repositories":["jfreey/dsh-opencode-go-usage"]}
 {"repository_id":1445920485,"node_id":"R_kgDOVi7-5Q","repository":"sukuangllp/dsh-life-workbench-custom","npm_packages":[],"source_repositories":["sukuangllp/dsh-life-workbench-custom"]}
 {"repository_id":1445929141,"node_id":"R_kgDOVi8gtQ","repository":"baitouwuya/dsh-super-cards","npm_packages":["dsh-super-cards"],"source_repositories":["baitouwuya/dsh-super-cards"]}
-{"repository_id":1445929794,"node_id":"R_kgDOVi8jQg","repository":"highho/dsh-game-studio-presets","npm_packages":[],"source_repositories":["highho/dsh-game-studio-presets"]}
+{"repository_id":1445929794,"node_id":"R_kgDOVi8jQg","repository":"highho/dsh-game-studio-presets","npm_packages":["dsh-game-studio-presets"],"source_repositories":["highho/dsh-game-studio-presets"]}
 {"repository_id":1445932126,"node_id":"R_kgDOVi8sXg","repository":"heinrich0505/dsh-theme-material","npm_packages":["dsh-theme-material"],"source_repositories":["heinrich0505/dsh-theme-material"]}
 {"repository_id":1445946148,"node_id":"R_kgDOVi9jJA","repository":"Him666233/dsh-inline-diff","npm_packages":["@him666233/dsh-inline-diff"],"source_repositories":["him666233/dsh-inline-diff"]}
 {"repository_id":1445954391,"node_id":"R_kgDOVi-DVw","repository":"pzr-Ryan/dsh-plugins","npm_packages":[],"source_repositories":["pzr-ryan/dsh-plugins"]}
@@ -12590,7 +12590,7 @@
 {"repository_id":1456103168,"node_id":"R_kgDOVspfAA","repository":"chicochol/dsh-holopet","npm_packages":["dsh-pet-holocubic"],"source_repositories":["chicochol/dsh-holopet"]}
 {"repository_id":1456105350,"node_id":"R_kgDOVspnhg","repository":"jianwuzhao/streamer","npm_packages":["dsh-dafeiyu-evolve"],"source_repositories":["jianwuzhao/streamer"]}
 {"repository_id":1456108185,"node_id":"R_kgDOVspymQ","repository":"ruohan0713/dsh-theme-studio","npm_packages":["dsh-theme-studio-art"],"source_repositories":["ruohan0713/dsh-theme-studio"]}
-{"repository_id":1456110084,"node_id":"R_kgDOVsp6BA","repository":"hemu996/smart-ppt-designer","npm_packages":["smart-ppt-studio"],"source_repositories":["hemu996/smart-ppt-designer"]}
+{"repository_id":1456110084,"node_id":"R_kgDOVsp6BA","repository":"hemu996/smart-ppt-designer","npm_packages":["@local/smart-ppt-studio","smart-ppt-studio"],"source_repositories":["hemu996/smart-ppt-designer"]}
 {"repository_id":1456127905,"node_id":"R_kgDOVsq_oQ","repository":"mysteriousPldq/dsh-market-seed","npm_packages":[],"source_repositories":["ldq0102261819/dsh-market-seed","mysteriouspldq/dsh-market-seed"]}
 {"repository_id":1456128060,"node_id":"R_kgDOVsrAPA","repository":"Ralsei1337/dsh-huoren","npm_packages":[],"source_repositories":["ralsei1337/dsh-huoren"]}
 {"repository_id":1456132498,"node_id":"R_kgDOVsrRkg","repository":"alexmbright/dsh-roblox-development","npm_packages":["@alexturbo/dsh-roblox-development"],"source_repositories":["alexmbright/dsh-roblox-development"]}
@@ -16577,7 +16577,7 @@
 {"repository_id":1491091455,"node_id":"R_kgDOWOA__w","repository":"thomasly/dsh-side-question","npm_packages":[],"source_repositories":["thomasly/dsh-side-question"]}
 {"repository_id":1491117367,"node_id":"R_kgDOWOClNw","repository":"694185819/dsh-translate-tool","npm_packages":[],"source_repositories":["694185819/dsh-translate-tool"]}
 {"repository_id":1491124130,"node_id":"R_kgDOWOC_og","repository":"gknows/dsh-orchestrator","npm_packages":[],"source_repositories":["gknows/dsh-orchestrator"]}
-{"repository_id":1491147454,"node_id":"R_kgDOWOEavg","repository":"xlixseek/dsh-ops-preset","npm_packages":[],"source_repositories":["scstar0405-stack/dsh-ops-preset"]}
+{"repository_id":1491147454,"node_id":"R_kgDOWOEavg","repository":"xlixseek/dsh-ops-preset","npm_packages":[],"source_repositories":["scstar0405-stack/dsh-ops-preset","xlixseek/dsh-ops-preset"]}
 {"repository_id":1491160267,"node_id":"R_kgDOWOFMyw","repository":"Kannmu/dsh-raw-mode","npm_packages":["dsh-raw-mode"],"source_repositories":["kannmu/dsh-raw-mode"]}
 {"repository_id":1491201603,"node_id":"R_kgDOWOHuQw","repository":"HanEightTurtle/dsh-plugin-plain-session-id","npm_packages":["dsh-plugin-plain-session-id"],"source_repositories":["haneightturtle/dsh-plugin-plain-session-id"]}
 {"repository_id":1491208360,"node_id":"R_kgDOWOIIqA","repository":"zth211/dsh-nexus-reader","npm_packages":["dsh-nexus-reader"],"source_repositories":["zth211/dsh-nexus-reader"]}
@@ -17673,7 +17673,7 @@
 {"repository_id":1504073945,"node_id":"R_kgDOWaZY2Q","repository":"LunaVeL-Li/dsh-balance","npm_packages":[],"source_repositories":["lunavel-li/dsh-balance"]}
 {"repository_id":1504078069,"node_id":"R_kgDOWaZo9Q","repository":"Tbiny/bili-browsing","npm_packages":[],"source_repositories":["tbiny/bili-browsing"]}
 {"repository_id":1504085152,"node_id":"R_kgDOWaaEoA","repository":"nk6tnyvw2z-pixel/dsh-session-toolkit","npm_packages":["@jamesguooo/dsh-session-toolkit"],"source_repositories":["nk6tnyvw2z-pixel/dsh-session-toolkit"]}
-{"repository_id":1504099487,"node_id":"R_kgDOWaa8nw","repository":"lzx6133-cloud-all/dsh-skydive-win","npm_packages":[],"source_repositories":["lzx6133-cloud-all/dsh-skydive-win"]}
+{"repository_id":1504099487,"node_id":"R_kgDOWaa8nw","repository":"lzx6133-cloud-all/dsh-skydive-win","npm_packages":["dsh-skydive-win"],"source_repositories":["lzx6133-cloud-all/dsh-skydive-win"]}
 {"repository_id":1504120341,"node_id":"R_kgDOWacOFQ","repository":"HoppoChan0721/dsh-chibi-studio","npm_packages":[],"source_repositories":["hoppochan0721/dsh-chibi-studio"]}
 {"repository_id":1504124421,"node_id":"R_kgDOWaceBQ","repository":"nameYuri/dsh-lunar-clock","npm_packages":[],"source_repositories":["nameyuri/dsh-lunar-clock"]}
 {"repository_id":1504132328,"node_id":"R_kgDOWac86A","repository":"58ossbar/dsh-edu-video","npm_packages":[],"source_repositories":["58ossbar/dsh-edu-video"]}
