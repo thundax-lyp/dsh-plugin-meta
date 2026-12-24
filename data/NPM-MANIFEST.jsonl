@@ -147,6 +147,7 @@
 {"package":"@awiki/dsh-plugin"}
 {"package":"@awoodwhale/dsh-skill-mcp-manager"}
 {"package":"@axiaohungry/dsh-llm-workbuddy"}
+{"package":"@axtut/dsh-first-run"}
 {"package":"@ayanehana/dsh-reasoning-effort"}
 {"package":"@ayaojies/dsh-mobile-android-test"}
 {"package":"@badai147/dsh-ocgo-usage"}
@@ -401,6 +402,7 @@
 {"package":"@dptech-corp/bohrium-dsh-bohr-cli"}
 {"package":"@dr-co/dsh-graceful-restart"}
 {"package":"@dr-co/dsh-nodes"}
+{"package":"@dr-co/dshcli"}
 {"package":"@dreanzy/dsh-mcp-pack"}
 {"package":"@dreanzy/dsh-model-pack"}
 {"package":"@dreanzy/dsh-plugin-pack"}
@@ -1129,6 +1131,7 @@
 {"package":"@lixinyue1218/dsh-theme-four-gentlemen"}
 {"package":"@liyuk/dsh-quota-router"}
 {"package":"@lizhijie429/dsh-task-notifier"}
+{"package":"@lizimin/dsh-genshin-themes"}
 {"package":"@lizimin/dsh-session-search"}
 {"package":"@liziyu352/dsh-desktop-web"}
 {"package":"@ljwei-stak/dsh-model-route-bot"}
@@ -1154,6 +1157,7 @@
 {"package":"@lornatang/dsh-atlassian"}
 {"package":"@lornatang/dsh-caveman"}
 {"package":"@lornatang/dsh-codex-security"}
+{"package":"@lornatang/dsh-composer-predictions"}
 {"package":"@lornatang/dsh-frontgate"}
 {"package":"@lornatang/dsh-github"}
 {"package":"@lornatang/dsh-notion"}
@@ -1274,6 +1278,7 @@
 {"package":"@maxhsu/dsh-forge"}
 {"package":"@maximehu97/dsh-meeting"}
 {"package":"@mazov2love/dsh-remote-control"}
+{"package":"@mcl-space/dsh-cloud-plugin"}
 {"package":"@mdalboni/dsh-mobile"}
 {"package":"@mebular/dsh-plugin"}
 {"package":"@megapandas/dsh-advisor"}
@@ -1428,6 +1433,7 @@
 {"package":"@mstar-harness/dsh"}
 {"package":"@mtl-academic/dsh-patent"}
 {"package":"@mugencomic/dsh-comfyui"}
+{"package":"@mwk719/dsh-file-share"}
 {"package":"@mwk719/dsh-restart"}
 {"package":"@mysterycode-liwen/dsh-credential-vault"}
 {"package":"@mysterycode-liwen/dsh-mail"}
@@ -1690,6 +1696,7 @@
 {"package":"@sanqianyu/dsh-copy-library"}
 {"package":"@sanqianyu/dsh-knowledge-base"}
 {"package":"@sanqianyu/dsh-watchdog-plugin"}
+{"package":"@sanqianyu/dsh-work-summary"}
 {"package":"@saolence/dsh-restart-handoff"}
 {"package":"@saoutax/dsh-full-access"}
 {"package":"@saoutax/dsh-prompt-polish"}
@@ -1747,6 +1754,7 @@
 {"package":"@soffits/dsh-fallback-models"}
 {"package":"@soffits/dsh-oidc"}
 {"package":"@soffits/dsh-telegram-bot"}
+{"package":"@solitude_zy/dsh-todo"}
 {"package":"@solvashq/dsh-theme"}
 {"package":"@sorooy/dsh-read-aloud"}
 {"package":"@specstream/dsh-plugin"}
@@ -1771,6 +1779,7 @@
 {"package":"@steven-wu/dsh-cost-meter"}
 {"package":"@steven-wu/dsh-linked-folders"}
 {"package":"@stifer/dsh-harvest"}
+{"package":"@stijnus/dsh-supabase"}
 {"package":"@stmcw1/dacw"}
 {"package":"@stmol/dsh-prompt-lib"}
 {"package":"@stmol/dsh-rub-cost"}
@@ -1814,6 +1823,7 @@
 {"package":"@takboo/dsh-session-bin"}
 {"package":"@tangzai/dsh-ui-archive-manager"}
 {"package":"@tanhonn/dsh-plantuml"}
+{"package":"@tanson515/agent-mesh"}
 {"package":"@taosee258/dsh-client-ui-skin-qingxiao"}
 {"package":"@taptap/dsh-maker"}
 {"package":"@taptap/instant-games-open-mcp"}
@@ -1928,6 +1938,7 @@
 {"package":"@wangxiaocuo/dsh-composer-prefill"}
 {"package":"@wangxiaocuo/dsh-session-trash"}
 {"package":"@wanziya/dsh-tunnel"}
+{"package":"@wayblink/kanbanplus-dsh"}
 {"package":"@wayneyu430227/dsh-voice-agent"}
 {"package":"@wdcjx/dsh-embed"}
 {"package":"@weaxs/dsh-knot"}
@@ -2122,6 +2133,7 @@
 {"package":"@yiliang114/dsh-session-deck"}
 {"package":"@yilinxiao/dsh-mcp-lazy"}
 {"package":"@yimiliya/dsh-prompt-optimizer-bundle"}
+{"package":"@yiqirq/dsh-remote-client"}
 {"package":"@yishuiliufang/dsh-relaunch"}
 {"package":"@yitian951012/dsh-project-dev-flow"}
 {"package":"@yixikkjkj/dsh-meideng-astr-explorer"}
@@ -2164,6 +2176,7 @@
 {"package":"@yxzpro/dsh-library"}
 {"package":"@yyds-dudu/dsh-novel-reader"}
 {"package":"@z1995418/dsh-file-menu"}
+{"package":"@zacardfang/dsh-ecom-suite"}
 {"package":"@zaofan/dsh-qqbot"}
 {"package":"@zasset/za-analysis"}
 {"package":"@zasset/za-data"}
@@ -2332,6 +2345,7 @@
 {"package":"bloomtutor-dsh"}
 {"package":"box-select-copy"}
 {"package":"brooks-lint"}
+{"package":"bvc-maintenance-skill"}
 {"package":"campfire-dsh-plugin"}
 {"package":"cc-bridge-plugin"}
 {"package":"cc-safety-net"}
@@ -2568,6 +2582,7 @@
 {"package":"dsh-agreement-check"}
 {"package":"dsh-agy"}
 {"package":"dsh-agy-cli"}
+{"package":"dsh-agy-cli-native"}
 {"package":"dsh-agy-link"}
 {"package":"dsh-agy-native"}
 {"package":"dsh-agy-provider"}
@@ -2578,6 +2593,7 @@
 {"package":"dsh-ai-connector"}
 {"package":"dsh-ai-courses"}
 {"package":"dsh-ai-credits"}
+{"package":"dsh-ai-crypto-analysis"}
 {"package":"dsh-ai-diagrams"}
 {"package":"dsh-ai-gateway-provider"}
 {"package":"dsh-ai-history"}
@@ -2596,6 +2612,7 @@
 {"package":"dsh-ai-studio"}
 {"package":"dsh-ai-subtitle"}
 {"package":"dsh-ai-terminal-pet"}
+{"package":"dsh-ai-us-stock-analysis"}
 {"package":"dsh-ai-video-generator"}
 {"package":"dsh-ai-wiki"}
 {"package":"dsh-ai4scholar"}
@@ -2653,6 +2670,7 @@
 {"package":"dsh-answer-reviewer"}
 {"package":"dsh-answer-style"}
 {"package":"dsh-answer-timing"}
+{"package":"dsh-antdigital-credits"}
 {"package":"dsh-anthropic-fonts"}
 {"package":"dsh-anti-interrupt"}
 {"package":"dsh-antigravity"}
@@ -2699,6 +2717,7 @@
 {"package":"dsh-app-updater"}
 {"package":"dsh-appdata-scanner"}
 {"package":"dsh-appearance-gallery"}
+{"package":"dsh-appearance-hub-cj"}
 {"package":"dsh-appearance-master"}
 {"package":"dsh-application-blueprint-library"}
 {"package":"dsh-approval-consult"}
@@ -2708,6 +2727,7 @@
 {"package":"dsh-approval-hotkeys"}
 {"package":"dsh-approval-llm"}
 {"package":"dsh-approval-notes"}
+{"package":"dsh-approval-overlay"}
 {"package":"dsh-approval-pop"}
 {"package":"dsh-approval-popup"}
 {"package":"dsh-approval-radar"}
@@ -2967,6 +2987,7 @@
 {"package":"dsh-better-display"}
 {"package":"dsh-better-edit"}
 {"package":"dsh-better-file-viewer"}
+{"package":"dsh-better-github"}
 {"package":"dsh-better-input"}
 {"package":"dsh-better-left-sidebar"}
 {"package":"dsh-better-markdown"}
@@ -3234,6 +3255,7 @@
 {"package":"dsh-chat-background"}
 {"package":"dsh-chat-cleaner"}
 {"package":"dsh-chat-code-interpreter"}
+{"package":"dsh-chat-comprehension"}
 {"package":"dsh-chat-cost"}
 {"package":"dsh-chat-ctxmenu"}
 {"package":"dsh-chat-digest"}
@@ -3445,6 +3467,7 @@
 {"package":"dsh-codex-migration"}
 {"package":"dsh-codex-mode"}
 {"package":"dsh-codex-notify"}
+{"package":"dsh-codex-persistent"}
 {"package":"dsh-codex-pet"}
 {"package":"dsh-codex-port"}
 {"package":"dsh-codex-review"}
@@ -3526,6 +3549,7 @@
 {"package":"dsh-compaction-selective"}
 {"package":"dsh-compaction-sticky-window"}
 {"package":"dsh-compaction-tower"}
+{"package":"dsh-compaction-tuner"}
 {"package":"dsh-compaction-vcc"}
 {"package":"dsh-compaction-weave"}
 {"package":"dsh-companion-im"}
@@ -3587,12 +3611,14 @@
 {"package":"dsh-config-sync-plugin"}
 {"package":"dsh-config-vault"}
 {"package":"dsh-confirm-gate"}
+{"package":"dsh-confirmation-chime"}
 {"package":"dsh-conflict-doctor"}
 {"package":"dsh-conn-check"}
 {"package":"dsh-connect"}
 {"package":"dsh-connect-agnes-token-plan"}
 {"package":"dsh-connect-atomcode"}
 {"package":"dsh-connect-codearts"}
+{"package":"dsh-connect-codex"}
 {"package":"dsh-connect-credits"}
 {"package":"dsh-connect-doubao"}
 {"package":"dsh-connect-doubao-plus"}
@@ -3718,6 +3744,7 @@
 {"package":"dsh-copy-as"}
 {"package":"dsh-copy-tool"}
 {"package":"dsh-copyright-kit"}
+{"package":"dsh-coralbricks-provider"}
 {"package":"dsh-coros-badge"}
 {"package":"dsh-coros-sport"}
 {"package":"dsh-cortex"}
@@ -3736,6 +3763,7 @@
 {"package":"dsh-cot-cn-constraint"}
 {"package":"dsh-cot-translation-custom"}
 {"package":"dsh-cot-translation-reader"}
+{"package":"dsh-council-room"}
 {"package":"dsh-coupons"}
 {"package":"dsh-course-assistant"}
 {"package":"dsh-course-notes"}
@@ -3907,6 +3935,7 @@
 {"package":"dsh-delete-center"}
 {"package":"dsh-delete-chat"}
 {"package":"dsh-delete-guard"}
+{"package":"dsh-delete-history"}
 {"package":"dsh-delete-plugin"}
 {"package":"dsh-delete-session-menu"}
 {"package":"dsh-delete-sessions"}
@@ -4222,6 +4251,7 @@
 {"package":"dsh-esp32-buddy"}
 {"package":"dsh-esp32agent"}
 {"package":"dsh-essay-rubric-check"}
+{"package":"dsh-essay-writer"}
 {"package":"dsh-essential-tools"}
 {"package":"dsh-eta-forecast"}
 {"package":"dsh-eteams"}
@@ -4410,6 +4440,7 @@
 {"package":"dsh-flock"}
 {"package":"dsh-flomo"}
 {"package":"dsh-flomo-report"}
+{"package":"dsh-flow-queue"}
 {"package":"dsh-flowglass"}
 {"package":"dsh-flowix-memory"}
 {"package":"dsh-flowx-plugin"}
@@ -4614,6 +4645,7 @@
 {"package":"dsh-goal-contract"}
 {"package":"dsh-goal-iteration"}
 {"package":"dsh-goal-loop"}
+{"package":"dsh-goal-watchdog"}
 {"package":"dsh-goalprior"}
 {"package":"dsh-godbot"}
 {"package":"dsh-godot-skill"}
@@ -4690,6 +4722,7 @@
 {"package":"dsh-hakimi-theme"}
 {"package":"dsh-half-page"}
 {"package":"dsh-hand-note"}
+{"package":"dsh-handoff-audit"}
 {"package":"dsh-handoff-button"}
 {"package":"dsh-handoff-compaction"}
 {"package":"dsh-handoff-session"}
@@ -4751,6 +4784,7 @@
 {"package":"dsh-hgdb-convert-studio"}
 {"package":"dsh-hidden-risk-map"}
 {"package":"dsh-hide-empty-workspace"}
+{"package":"dsh-hide-sessions"}
 {"package":"dsh-hide-update-badge"}
 {"package":"dsh-hide-workspaces"}
 {"package":"dsh-hierarchical-fishmemory"}
@@ -4935,6 +4969,7 @@
 {"package":"dsh-input-prediction"}
 {"package":"dsh-input-rewriter"}
 {"package":"dsh-input-traffic"}
+{"package":"dsh-inquiry"}
 {"package":"dsh-insight"}
 {"package":"dsh-insight-tree"}
 {"package":"dsh-inspiration-deck-workshop"}
@@ -5216,6 +5251,7 @@
 {"package":"dsh-live-compact-x"}
 {"package":"dsh-live-data"}
 {"package":"dsh-live-handoff"}
+{"package":"dsh-live-meeting"}
 {"package":"dsh-live-notify"}
 {"package":"dsh-live-pixel"}
 {"package":"dsh-live-speak"}
@@ -5440,6 +5476,7 @@
 {"package":"dsh-media-converter"}
 {"package":"dsh-media-desk"}
 {"package":"dsh-media-lens"}
+{"package":"dsh-media-look"}
 {"package":"dsh-media-preview"}
 {"package":"dsh-media-skills"}
 {"package":"dsh-media-skin"}
@@ -5463,6 +5500,7 @@
 {"package":"dsh-memento"}
 {"package":"dsh-memewiki"}
 {"package":"dsh-memj"}
+{"package":"dsh-memkernel"}
 {"package":"dsh-memledger"}
 {"package":"dsh-memo-kit"}
 {"package":"dsh-memoir"}
@@ -5701,6 +5739,7 @@
 {"package":"dsh-modellix"}
 {"package":"dsh-modelops"}
 {"package":"dsh-models-radar"}
+{"package":"dsh-modelscope-pool-magic"}
 {"package":"dsh-modeltester"}
 {"package":"dsh-modern-web-guidance"}
 {"package":"dsh-modes"}
@@ -6038,6 +6077,7 @@
 {"package":"dsh-openclaw-memory"}
 {"package":"dsh-opencli"}
 {"package":"dsh-opencode-bridge"}
+{"package":"dsh-opencode-classic-sidebar"}
 {"package":"dsh-opencode-cli-bridge"}
 {"package":"dsh-opencode-client"}
 {"package":"dsh-opencode-connect"}
@@ -6116,6 +6156,7 @@
 {"package":"dsh-outsourcing-expert"}
 {"package":"dsh-overall-mcp"}
 {"package":"dsh-overleaf"}
+{"package":"dsh-overtime-calculator"}
 {"package":"dsh-owlrunkit"}
 {"package":"dsh-pace-calc"}
 {"package":"dsh-pack-and-go"}
@@ -6305,6 +6346,7 @@
 {"package":"dsh-pixmart"}
 {"package":"dsh-plain-memory"}
 {"package":"dsh-plain-talk"}
+{"package":"dsh-plain-talk-cj"}
 {"package":"dsh-plan-act-models"}
 {"package":"dsh-plan-and-execute"}
 {"package":"dsh-plan-assistant"}
@@ -6432,6 +6474,7 @@
 {"package":"dsh-plugin-dshm"}
 {"package":"dsh-plugin-dualtransfer"}
 {"package":"dsh-plugin-education"}
+{"package":"dsh-plugin-egolite"}
 {"package":"dsh-plugin-ekko-skin-manager"}
 {"package":"dsh-plugin-entry-check"}
 {"package":"dsh-plugin-error-radar"}
@@ -6460,6 +6503,7 @@
 {"package":"dsh-plugin-garmin-dashboard"}
 {"package":"dsh-plugin-gate"}
 {"package":"dsh-plugin-genui"}
+{"package":"dsh-plugin-git-branch"}
 {"package":"dsh-plugin-git-composer"}
 {"package":"dsh-plugin-git-dev-kb"}
 {"package":"dsh-plugin-git-graph"}
@@ -6597,6 +6641,7 @@
 {"package":"dsh-plugin-prompt-polish"}
 {"package":"dsh-plugin-prompt-tips"}
 {"package":"dsh-plugin-prompt-tool"}
+{"package":"dsh-plugin-proteinj"}
 {"package":"dsh-plugin-proxy"}
 {"package":"dsh-plugin-pwsh7"}
 {"package":"dsh-plugin-qr-connect"}
@@ -6616,6 +6661,7 @@
 {"package":"dsh-plugin-relay-room"}
 {"package":"dsh-plugin-release-skill"}
 {"package":"dsh-plugin-remote-access"}
+{"package":"dsh-plugin-remover"}
 {"package":"dsh-plugin-repeat-tool-guard"}
 {"package":"dsh-plugin-reply-with-images"}
 {"package":"dsh-plugin-repopanel"}
@@ -6723,6 +6769,7 @@
 {"package":"dsh-plugin-toolkit"}
 {"package":"dsh-plugin-touchline"}
 {"package":"dsh-plugin-tower"}
+{"package":"dsh-plugin-translate-flow"}
 {"package":"dsh-plugin-translation"}
 {"package":"dsh-plugin-trim"}
 {"package":"dsh-plugin-type"}
@@ -7014,6 +7061,7 @@
 {"package":"dsh-ptc-noargs"}
 {"package":"dsh-ptc-plus"}
 {"package":"dsh-publish-helper"}
+{"package":"dsh-publisher-cj"}
 {"package":"dsh-publisher-radar"}
 {"package":"dsh-pubmed"}
 {"package":"dsh-pulse"}
@@ -7161,6 +7209,7 @@
 {"package":"dsh-rainbow-activity"}
 {"package":"dsh-raindrop"}
 {"package":"dsh-rampart"}
+{"package":"dsh-ratchet"}
 {"package":"dsh-raw-mode"}
 {"package":"dsh-rcoder-ggplot"}
 {"package":"dsh-rdm"}
@@ -7340,6 +7389,7 @@
 {"package":"dsh-result-only-view"}
 {"package":"dsh-resume-check"}
 {"package":"dsh-resume-kit"}
+{"package":"dsh-resume-latex"}
 {"package":"dsh-resume-optimizer-jd-match-cvtailor"}
 {"package":"dsh-resume-screening"}
 {"package":"dsh-retrace"}
@@ -7473,6 +7523,7 @@
 {"package":"dsh-schemadock"}
 {"package":"dsh-scholar-digest"}
 {"package":"dsh-school"}
+{"package":"dsh-schopfloor"}
 {"package":"dsh-scidata-plugin"}
 {"package":"dsh-science"}
 {"package":"dsh-science-plugin"}
@@ -7495,6 +7546,7 @@
 {"package":"dsh-screen"}
 {"package":"dsh-screen-control"}
 {"package":"dsh-screen-guard"}
+{"package":"dsh-screen-read-confirm"}
 {"package":"dsh-screen-switcher"}
 {"package":"dsh-screenkit"}
 {"package":"dsh-screensaver"}
@@ -7570,6 +7622,7 @@
 {"package":"dsh-serper-search"}
 {"package":"dsh-server-control"}
 {"package":"dsh-server-deck"}
+{"package":"dsh-server-manager"}
 {"package":"dsh-server-monitor"}
 {"package":"dsh-server-ops-agent"}
 {"package":"dsh-server-resources"}
@@ -7773,6 +7826,7 @@
 {"package":"dsh-settlement-docs"}
 {"package":"dsh-sev"}
 {"package":"dsh-seven-inbox"}
+{"package":"dsh-sf-theme"}
 {"package":"dsh-sgme"}
 {"package":"dsh-shadertoy-skin"}
 {"package":"dsh-shanqi-theme"}
@@ -7975,6 +8029,7 @@
 {"package":"dsh-skin-win2000"}
 {"package":"dsh-sky-canvas"}
 {"package":"dsh-sky-window"}
+{"package":"dsh-skydive-voice"}
 {"package":"dsh-skydive-win"}
 {"package":"dsh-skydivekit"}
 {"package":"dsh-skynet-prompt"}
@@ -8222,6 +8277,7 @@
 {"package":"dsh-surcharge-guard"}
 {"package":"dsh-surfcore-usage"}
 {"package":"dsh-survival-mode"}
+{"package":"dsh-sustain-mode"}
 {"package":"dsh-suzu-memory"}
 {"package":"dsh-svg-fences"}
 {"package":"dsh-sw-cad"}
@@ -8325,6 +8381,7 @@
 {"package":"dsh-taskboard"}
 {"package":"dsh-taskbridge"}
 {"package":"dsh-taskflow"}
+{"package":"dsh-taskflow-local"}
 {"package":"dsh-taskfold"}
 {"package":"dsh-taskswarm"}
 {"package":"dsh-tauri"}
@@ -8343,6 +8400,7 @@
 {"package":"dsh-te-prune"}
 {"package":"dsh-team-control"}
 {"package":"dsh-team-dev"}
+{"package":"dsh-team-discussion"}
 {"package":"dsh-team-dispatch"}
 {"package":"dsh-team-flow-continuous"}
 {"package":"dsh-team-janitor"}
@@ -8571,6 +8629,7 @@
 {"package":"dsh-token-use"}
 {"package":"dsh-token-viz"}
 {"package":"dsh-tokenbank"}
+{"package":"dsh-tokenbank-provider"}
 {"package":"dsh-tokeneconomizer"}
 {"package":"dsh-tokenhub-usage"}
 {"package":"dsh-tokenledger"}
@@ -8632,6 +8691,7 @@
 {"package":"dsh-tool-writing"}
 {"package":"dsh-toolbox-ui"}
 {"package":"dsh-toolbox-web"}
+{"package":"dsh-toolcall-repair"}
 {"package":"dsh-toolcast"}
 {"package":"dsh-toolfold"}
 {"package":"dsh-tools"}
@@ -8855,6 +8915,7 @@
 {"package":"dsh-vertical-layout"}
 {"package":"dsh-vesta-theme"}
 {"package":"dsh-vhcu"}
+{"package":"dsh-viaim-connector"}
 {"package":"dsh-vibe-math"}
 {"package":"dsh-vibe-study"}
 {"package":"dsh-vibeboard"}
@@ -8904,6 +8965,7 @@
 {"package":"dsh-visual-interactive-engine"}
 {"package":"dsh-visual-option"}
 {"package":"dsh-visual-plugin"}
+{"package":"dsh-visual-response"}
 {"package":"dsh-visualization"}
 {"package":"dsh-visualstudio-using"}
 {"package":"dsh-vitals"}
@@ -8975,6 +9037,7 @@
 {"package":"dsh-wanfeng-studio"}
 {"package":"dsh-wangchao"}
 {"package":"dsh-warden"}
+{"package":"dsh-warm-paper"}
 {"package":"dsh-warm-theme"}
 {"package":"dsh-warmpass"}
 {"package":"dsh-warp-prism"}
@@ -9091,6 +9154,7 @@
 {"package":"dsh-whale-catch"}
 {"package":"dsh-whale-catcher"}
 {"package":"dsh-whale-chat"}
+{"package":"dsh-whale-cj"}
 {"package":"dsh-whale-codex-quota"}
 {"package":"dsh-whale-console"}
 {"package":"dsh-whale-desktop-launcher"}
@@ -9237,6 +9301,7 @@
 {"package":"dsh-workspace-activity"}
 {"package":"dsh-workspace-api"}
 {"package":"dsh-workspace-api-key"}
+{"package":"dsh-workspace-archive-age"}
 {"package":"dsh-workspace-atlas"}
 {"package":"dsh-workspace-browser"}
 {"package":"dsh-workspace-cake"}
@@ -9267,6 +9332,7 @@
 {"package":"dsh-workspace-nest"}
 {"package":"dsh-workspace-optimize"}
 {"package":"dsh-workspace-organize"}
+{"package":"dsh-workspace-pager"}
 {"package":"dsh-workspace-picker-path"}
 {"package":"dsh-workspace-pin"}
 {"package":"dsh-workspace-ranswork"}
@@ -9553,6 +9619,7 @@
 {"package":"idea2paper-dsh"}
 {"package":"ik-dsh-ima"}
 {"package":"imgpost"}
+{"package":"ink-relief-dsh"}
 {"package":"internal-skill-workshop"}
 {"package":"iterate-plugin"}
 {"package":"jacky-creator"}
@@ -9653,6 +9720,7 @@
 {"package":"open-sea-skin-dsh"}
 {"package":"opencode-clean-arch"}
 {"package":"opencode-next"}
+{"package":"opencodego-buddy"}
 {"package":"opendesign-reasoning-and-monitor"}
 {"package":"openpals"}
 {"package":"oss-prompt-optimizer"}
