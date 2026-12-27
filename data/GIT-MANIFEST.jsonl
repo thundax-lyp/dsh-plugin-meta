@@ -9582,7 +9582,7 @@
 {"repository_id":1438643604,"node_id":"R_kgDOVb_1lA","repository":"ozjxnxh/dsh-session-trash","npm_packages":[],"source_repositories":["ozjxnxh/dsh-session-trash"]}
 {"repository_id":1438648466,"node_id":"R_kgDOVcAIkg","repository":"YukimuraSol/dsh-ui-block","npm_packages":[],"source_repositories":["yukimurasol/dsh-ui-block"]}
 {"repository_id":1438665772,"node_id":"R_kgDOVcBMLA","repository":"IRwDONE/dsh-tool-call-leak-fix","npm_packages":["@irwdone/dsh-tool-call-leak-fix"],"source_repositories":["irwdone/dsh-tool-call-leak-fix"]}
-{"repository_id":1438667659,"node_id":"R_kgDOVcBTiw","repository":"Gaudi-XIX/dsbot-session-create","npm_packages":["dsbot-session-create"],"source_repositories":["gaudi-xix/dsbot-session-create"]}
+{"repository_id":1438667659,"node_id":"R_kgDOVcBTiw","repository":"Gaudi-XIX/dsh-worksession-create","npm_packages":["dsbot-session-create"],"source_repositories":["gaudi-xix/dsbot-session-create"]}
 {"repository_id":1438676157,"node_id":"R_kgDOVcB0vQ","repository":"mmyddd/dsh-element-lens","npm_packages":[],"source_repositories":["mmyddd/dsh-element-lens"]}
 {"repository_id":1438687073,"node_id":"R_kgDOVcCfYQ","repository":"beibing173/dsh-token-count","npm_packages":[],"source_repositories":["beibing173/dsh-token-count"]}
 {"repository_id":1438692634,"node_id":"R_kgDOVcC1Gg","repository":"snaiheihei/dsh-snail-memory","npm_packages":["dsh-snail-memory"],"source_repositories":["snaiheihei/dsh-snail-memory"]}
@@ -17575,6 +17575,7 @@
 {"repository_id":1500851855,"node_id":"R_kgDOWXUujw","repository":"aitanser/dsh-patchkit","npm_packages":[],"source_repositories":["aitanser/dsh-patchkit"]}
 {"repository_id":1500869129,"node_id":"R_kgDOWXVyCQ","repository":"Mrcza/dsh-my-desktop","npm_packages":["dsh-my-desktop"],"source_repositories":["mrcza/dsh-my-desktop"]}
 {"repository_id":1500935240,"node_id":"R_kgDOWXZ0SA","repository":"Rextronlim/dsh-session-persona","npm_packages":[],"source_repositories":["rextronlim/dsh-session-persona"]}
+{"repository_id":1500939714,"node_id":"R_kgDOWXaFwg","repository":"baixiaomi-ai/orbit-memory","npm_packages":[],"source_repositories":["baixiaomi-ai/orbit-memory"]}
 {"repository_id":1500945122,"node_id":"R_kgDOWXaa4g","repository":"flyx1412/dsh-watermark-ai","npm_packages":[],"source_repositories":["flyx1412/dsh-watermark-ai"]}
 {"repository_id":1500965259,"node_id":"R_kgDOWXbpiw","repository":"zongmanqiu/dsh-plugins","npm_packages":[],"source_repositories":["zongmanqiu/dsh-plugins"]}
 {"repository_id":1501005446,"node_id":"R_kgDOWXeGhg","repository":"Error404NotFound1/Window-zoom-DSH","npm_packages":[],"source_repositories":["error404notfound1/window-zoom-dsh"]}
@@ -18394,3 +18395,6 @@
 {"repository_id":1511578449,"node_id":"R_kgDOWhjbUQ","repository":"zlhehe/dsh-plugin-progress-heartbeat","npm_packages":[],"source_repositories":["zlhehe/dsh-plugin-progress-heartbeat"]}
 {"repository_id":1511600471,"node_id":"R_kgDOWhkxVw","repository":"camik86/dsh-astra-ai-office","npm_packages":[],"source_repositories":["camik86/dsh-astra-ai-office"]}
 {"repository_id":1511634836,"node_id":"R_kgDOWhm3lA","repository":"camik86/dsh-astra-clock","npm_packages":[],"source_repositories":["camik86/dsh-astra-clock"]}
+{"repository_id":1511684602,"node_id":"R_kgDOWhp5-g","repository":"nxwish/dsh-liquid-glass","npm_packages":[],"source_repositories":["nxwish/dsh-liquid-glass"]}
+{"repository_id":1511718988,"node_id":"R_kgDOWhsATA","repository":"gmx369x/dsh-tidelight","npm_packages":[],"source_repositories":["gmx369x/dsh-tidelight"]}
+{"repository_id":1511837907,"node_id":"R_kgDOWhzQ0w","repository":"gang1711/dsh-long-message-to-txt","npm_packages":[],"source_repositories":["gang1711/dsh-long-message-to-txt"]}
