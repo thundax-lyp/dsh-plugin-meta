@@ -10984,7 +10984,7 @@
 {"repository_id":1446941549,"node_id":"R_kgDOVj6TbQ","repository":"MatriQ/rea-gp","npm_packages":["dsh-rea-gp"],"source_repositories":["matriq/rea-gp"]}
 {"repository_id":1446951987,"node_id":"R_kgDOVj68Mw","repository":"XXGJ666/dsh-feiyu-affinity","npm_packages":["dsh-feiyu-affinity"],"source_repositories":["xxgj666/dsh-feiyu-affinity"]}
 {"repository_id":1446954639,"node_id":"R_kgDOVj7Gjw","repository":"XXGJ666/dsh-feiyu-vision","npm_packages":["dsh-feiyu-vision"],"source_repositories":["xxgj666/dsh-feiyu-vision"]}
-{"repository_id":1446957583,"node_id":"R_kgDOVj7SDw","repository":"jiajinyuan/dsh-mcp-skill-list","npm_packages":[],"source_repositories":["jiajinyuan/dsh-mcp-skill-list"]}
+{"repository_id":1446957583,"node_id":"R_kgDOVj7SDw","repository":"yunfeng918/dsh-mcp-skill-list","npm_packages":[],"source_repositories":["jiajinyuan/dsh-mcp-skill-list"]}
 {"repository_id":1446963079,"node_id":"R_kgDOVj7nhw","repository":"chenhao233/pmnote-agent-plugin","npm_packages":[],"source_repositories":["chenhao233/pmnote-agent-plugin"]}
 {"repository_id":1446970170,"node_id":"R_kgDOVj8DOg","repository":"No1064/dsh-web-browser","npm_packages":["dsh-web-browser"],"source_repositories":["no1064/dsh-web-browser"]}
 {"repository_id":1446975512,"node_id":"R_kgDOVj8YGA","repository":"han0han0le0ni/dsh-daughter","npm_packages":["dsh-daughter"],"source_repositories":["han0han0le0ni/dsh-daughter"]}
@@ -17509,7 +17509,7 @@
 {"repository_id":1499575520,"node_id":"R_kgDOWWG04A","repository":"Haoming0311/dsh-model-price","npm_packages":["dsh-model-price"],"source_repositories":["haoming0311/dsh-model-price"]}
 {"repository_id":1499582167,"node_id":"R_kgDOWWHO1w","repository":"arfarfgit/dsh-relay","npm_packages":["@npmghost/dsh-relay"],"source_repositories":["arfarfgit/dsh-relay"]}
 {"repository_id":1499595709,"node_id":"R_kgDOWWIDvQ","repository":"arfarfgit/dsh-session-colors","npm_packages":["@npmghost/dsh-session-colors"],"source_repositories":["arfarfgit/dsh-session-colors"]}
-{"repository_id":1499597994,"node_id":"R_kgDOWWIMqg","repository":"temotee2103/dsh-swoop","npm_packages":[],"source_repositories":["temotee2103/dsh-swoop"]}
+{"repository_id":1499597994,"node_id":"R_kgDOWWIMqg","repository":"temotee2103/dsh-skydive-swoop","npm_packages":[],"source_repositories":["temotee2103/dsh-swoop"]}
 {"repository_id":1499621697,"node_id":"R_kgDOWWJpQQ","repository":"mpinaev/dsh-docs-guard","npm_packages":["@mpinaev/dsh-docs-guard"],"source_repositories":["mpinaev/dsh-docs-guard"]}
 {"repository_id":1499636006,"node_id":"R_kgDOWWKhJg","repository":"m8f1m8f1/dsh-host-selfresume","npm_packages":["dsh-host-selfresume"],"source_repositories":["m8f1m8f1/dsh-host-selfresume"]}
 {"repository_id":1499674322,"node_id":"R_kgDOWWM20g","repository":"xiasharp2017/dsh-html-studio","npm_packages":["dsh-html-studio"],"source_repositories":["xiasharp2017/dsh-html-studio"]}
@@ -18753,7 +18753,7 @@
 {"repository_id":1512846210,"node_id":"R_kgDOWiwzgg","repository":"NekogamiJam/dsh-responses-ultrafast","npm_packages":["dsh-responses-ultrafast"],"source_repositories":["nekogamijam/dsh-responses-ultrafast"]}
 {"repository_id":1513026864,"node_id":"R_kgDOWi71MA","repository":"Y-ian-0729/dsh-plugin-kmp","npm_packages":[],"source_repositories":["y-ian-0729/dsh-plugin-kmp"]}
 {"repository_id":1513030591,"node_id":"R_kgDOWi8Dvw","repository":"Albretsen/mcpemails-agent-plugins","npm_packages":["dsh-mcpemails"],"source_repositories":["albretsen/mcpemails-agent-plugins"]}
-{"repository_id":1513043856,"node_id":"R_kgDOWi83kA","repository":"Autner/dsh-plugin-guard","npm_packages":["@autner/dsh-plugin-guard"],"source_repositories":["autner/dsh-plugin-guard"]}
+{"repository_id":1513043856,"node_id":"R_kgDOWi83kA","repository":"Autner/dsh-compat-keeper","npm_packages":["@autner/dsh-plugin-guard"],"source_repositories":["autner/dsh-plugin-guard"]}
 {"repository_id":1513134479,"node_id":"R_kgDOWjCZjw","repository":"JY129279/dsh-dialogue-ledger","npm_packages":[],"source_repositories":["jy129279/dsh-dialogue-ledger"]}
 {"repository_id":1513201788,"node_id":"R_kgDOWjGgfA","repository":"SkiesYang/dsh-delete-conversation","npm_packages":[],"source_repositories":["skiesyang/dsh-delete-conversation"]}
 {"repository_id":1513209520,"node_id":"R_kgDOWjG-sA","repository":"QIXIANG-258/dsh-theme-flandre","npm_packages":["dsh-theme-flandre"],"source_repositories":["qixiang-258/dsh-theme-flandre"]}
